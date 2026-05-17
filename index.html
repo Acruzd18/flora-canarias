@@ -28,16 +28,16 @@
     --radius: 14px;
     --sombra: 0 4px 18px rgba(0,0,0,0.10);
   }
-
+ 
   * { box-sizing: border-box; margin: 0; padding: 0; }
-
+ 
   body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     background: #f0f4f0;
     min-height: 100vh;
     color: #2C2C2A;
   }
-
+ 
   /* NAV */
   .topbar {
     background: var(--verde-oscuro);
@@ -71,11 +71,11 @@
     background: rgba(255,255,255,0.08);
   }
   .topbar button:hover { color: #fff; background: rgba(255,255,255,0.05); }
-
+ 
   /* CLASES */
   .clase { display: none; max-width: 860px; margin: 0 auto; padding: 28px 18px 60px; }
   .clase.visible { display: block; }
-
+ 
   .clase-header {
     text-align: center;
     margin-bottom: 32px;
@@ -105,7 +105,7 @@
     font-size: 15px;
     margin-top: 8px;
   }
-
+ 
   /* TARJETAS */
   .tarjeta {
     background: #fff;
@@ -124,7 +124,7 @@
     gap: 8px;
   }
   .tarjeta h2 .icono { font-size: 1.4rem; }
-
+ 
   /* DATOS EN CUADRÍCULA */
   .datos-grid {
     display: grid;
@@ -159,7 +159,7 @@
   .dato-card.coral .num-big { color: #993C1D; }
   .dato-card.morado .num-big { color: var(--morado); }
   .dato-card .etiqueta { font-size: 12px; color: #5F5E5A; font-weight: 700; }
-
+ 
   /* QUIZ */
   .quiz-pregunta {
     background: #fff;
@@ -196,7 +196,7 @@
   }
   .feedback.ok { background: #EAF3DE; color: #173404; }
   .feedback.mal { background: #FCEBEB; color: #501313; }
-
+ 
   /* ARRASTRAR */
   .drag-zona {
     background: var(--gris-claro);
@@ -227,7 +227,7 @@
   .chip.azul-chip  { background: var(--azul-claro); border-color: var(--azul); color: #0C447C; }
   .chip.coral-chip { background: var(--coral-claro); border-color: var(--coral); color: #993C1D; }
   .chip.naranja-chip { background: var(--naranja-claro); border-color: var(--naranja); color: #633806; }
-
+ 
   /* ACORDEÓN */
   .acordeon-item {
     background: #fff;
@@ -263,7 +263,7 @@
     border-top: 1px solid #F1EFE8;
   }
   .acordeon-contenido.visible { display: block; }
-
+ 
   /* PISOS DE VEGETACIÓN */
   .piso-container { position: relative; }
   .piso-barra {
@@ -301,7 +301,7 @@
     color: #5F5E5A;
   }
   .piso-detalle.visible { display: block; }
-
+ 
   /* PUNTUACIÓN */
   .marcador {
     background: var(--verde);
@@ -315,7 +315,7 @@
     gap: 8px;
     margin-bottom: 16px;
   }
-
+ 
   /* BOTÓN COMPROBAR */
   .btn-comprobar {
     background: var(--verde);
@@ -346,7 +346,7 @@
     transition: all 0.15s;
   }
   .btn-reiniciar:hover { background: var(--verde-claro); }
-
+ 
   /* ETIQUETAS RESULTADO DRAG */
   .resultado-drag {
     margin-top: 12px;
@@ -358,22 +358,22 @@
   }
   .resultado-drag.ok { background: #EAF3DE; color: #173404; display: block; }
   .resultado-drag.mal { background: #FCEBEB; color: #501313; display: block; }
-
+ 
   /* RESPONSIVE — móvil pequeño */
   @media (max-width: 520px) {
     .opciones { grid-template-columns: 1fr; }
     .datos-grid { grid-template-columns: repeat(2, 1fr); }
     .clase-header h1 { font-size: 1.5rem; }
   }
-
+ 
   /* ===== MEJORAS TÁCTILES Y TABLET ===== */
-
+ 
   /* Eliminar el resaltado azul al tocar en Android/iOS */
   * {
     -webkit-tap-highlight-color: transparent;
     -webkit-touch-callout: none;
   }
-
+ 
   /* Área mínima de toque de 44px para todos los botones interactivos */
   .topbar button,
   .opcion,
@@ -387,7 +387,7 @@
     min-height: 44px;
     touch-action: manipulation;
   }
-
+ 
   /* Chips más grandes y fáciles de tocar en tablet */
   .chip {
     padding: 10px 18px;
@@ -399,20 +399,20 @@
     -webkit-user-select: none;
     user-select: none;
   }
-
+ 
   /* Zonas de drop más grandes en tablet */
   .drag-zona {
     min-height: 80px;
     padding: 12px;
   }
-
+ 
   /* Opciones de quiz más grandes en tablet */
   .opcion {
     padding: 14px 16px;
     font-size: 15px;
     line-height: 1.4;
   }
-
+ 
   /* Evitar zoom al hacer clic en inputs en iOS/Android */
   input, select, textarea, button {
     font-size: 16px;
@@ -420,7 +420,7 @@
   .opcion, .btn-comprobar, .btn-reiniciar, .acordeon-btn {
     font-size: 15px; /* override para mantener diseño */
   }
-
+ 
   /* Tablet portrait y landscape (768px – 1024px) */
   @media (min-width: 600px) and (max-width: 1024px) {
     .topbar button {
@@ -428,82 +428,82 @@
       padding: 16px 12px;
       min-width: 140px;
     }
-
+ 
     .clase {
       padding: 28px 24px 60px;
     }
-
+ 
     .clase-header h1 {
       font-size: 1.8rem;
     }
-
+ 
     .tarjeta {
       padding: 24px 26px;
     }
-
+ 
     .opciones {
       grid-template-columns: 1fr 1fr;
       gap: 12px;
     }
-
+ 
     .datos-grid {
       grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
       gap: 14px;
     }
-
+ 
     .dato-card {
       padding: 18px 12px;
     }
-
+ 
     .dato-card .num-big {
       font-size: 2.1rem;
     }
-
+ 
     .chip {
       font-size: 15px;
       padding: 10px 20px;
     }
-
+ 
     .drag-zona {
       min-height: 100px;
     }
-
+ 
     .islas-grid {
       grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
     }
-
+ 
     .isla-card {
       padding: 16px 12px;
     }
-
+ 
     .piso-barra {
       padding: 14px 16px;
     }
-
+ 
     .piso-color {
       width: 52px;
       height: 52px;
       font-size: 1.5rem;
     }
-
+ 
     .acordeon-btn {
       padding: 16px 20px;
       font-size: 16px;
     }
   }
-
+ 
   /* Tablet landscape y pantallas medianas (> 768px) */
   @media (min-width: 768px) {
     .opciones {
       grid-template-columns: 1fr 1fr;
     }
-
+ 
     /* Columnas de drag más amplias */
     #banco-chips {
       min-height: 60px;
     }
   }
-
+ 
   /* Hover solo en dispositivos que soportan hover real (no táctiles) */
   @media (hover: none) {
     .dato-card:hover { transform: none; box-shadow: none; }
@@ -515,7 +515,7 @@
     .btn-comprobar:hover { background: var(--verde); }
     .btn-reiniciar:hover { background: none; }
     .topbar button:hover { color: #9FE1CB; background: none; }
-
+ 
     /* Estados :active para retroalimentación táctil en lugar de :hover */
     .dato-card:active { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(0,0,0,0.12); }
     .isla-card:active { transform: scale(1.03); }
@@ -526,7 +526,7 @@
     .acordeon-btn:active { background: var(--gris-claro); }
     .piso-barra:active { background: var(--gris-claro); }
   }
-
+ 
   /* Scroll suave en la barra de navegación en móvil/tablet */
   .topbar {
     -webkit-overflow-scrolling: touch;
@@ -535,14 +535,14 @@
   .topbar button {
     scroll-snap-align: start;
   }
-
+ 
   /* Prevenir selección de texto accidental al arrastrar */
   .chip, .drag-zona, .dato-card, .isla-card {
     -webkit-user-select: none;
     -moz-user-select: none;
     user-select: none;
   }
-
+ 
   /* MAPA ISLAS */
   .islas-grid {
     display: grid;
@@ -563,7 +563,7 @@
   .isla-card .nombre { font-weight: 800; font-size: 14px; color: var(--verde-oscuro); }
   .isla-card .num-especies { font-family: Georgia, 'Times New Roman', serif; font-size: 1.4rem; font-weight: 800; color: var(--verde); display: block; }
   .isla-card .label-pequeño { font-size: 11px; color: #5F5E5A; }
-
+ 
   .isla-detalle {
     display: none;
     margin-top: 12px;
@@ -575,7 +575,7 @@
     line-height: 1.6;
   }
   .isla-detalle.visible { display: block; }
-
+ 
   /* TIMELINE dispersión */
   .timeline { position: relative; padding-left: 32px; }
   .timeline::before {
@@ -606,7 +606,7 @@
   }
   .tl-item h3 { font-size: 15px; font-weight: 800; color: var(--verde-oscuro); margin-bottom: 4px; }
   .tl-item p { font-size: 13px; color: #5F5E5A; line-height: 1.5; }
-
+ 
   /* ZONA MAR */
   .mar-zona {
     border-radius: 10px;
@@ -624,7 +624,7 @@
   .mar-zona.infralitoral  { background: var(--morado-claro); border-color: var(--morado); color: #3C3489; }
   .mar-zona.pelagica      { background: #2C2C2A; border-color: #444; color: #D3D1C7; }
   .mar-zona.pelagica h3   { color: #fff; }
-
+ 
   .tag {
     display: inline-block;
     border-radius: 14px;
@@ -642,14 +642,14 @@
 </style>
 </head>
 <body>
-
+ 
 <nav class="topbar">
   <button data-clase="0" class="activa">🌿 Clase 1: Biodiversidad</button>
   <button data-clase="1">🌊 Clase 2: Origen y procedencia</button>
   <button data-clase="2">🦎 Clase 3: Endemismos</button>
   <button data-clase="3">🏔️ Clase 4: Medios y pisos</button>
 </nav>
-
+ 
 <!-- ========== CLASE 1 ========== -->
 <div class="clase visible" id="clase-0">
   <div class="clase-header">
@@ -657,7 +657,7 @@
     <h1>¿Cuántas especies viven en Canarias?</h1>
     <p>Explora los datos, descubre cuánta vida hay en nuestras islas y pon a prueba lo que sabes.</p>
   </div>
-
+ 
   <!-- BLOQUE INTRO -->
   <div class="tarjeta" style="background:var(--verde-oscuro);color:#fff;">
     <h2 style="color:#9FE1CB;"><span class="icono">🌋</span> Un archipiélago volcánico lleno de vida</h2>
@@ -677,7 +677,7 @@
       </div>
     </div>
   </div>
-
+ 
   <!-- ACTIVIDAD 1: EXPLORAR DATOS -->
   <div class="tarjeta">
     <h2><span class="icono">🔍</span> Explora las cifras — haz clic en cada grupo</h2>
@@ -685,7 +685,7 @@
     <div class="datos-grid" id="datos-c1"></div>
     <div id="info-dato" style="margin-top:14px;padding:12px 16px;border-radius:10px;background:var(--verde-claro);color:var(--verde-oscuro);font-size:14px;font-weight:600;display:none;"></div>
   </div>
-
+ 
   <!-- ACTIVIDAD 2: ISLAS -->
   <div class="tarjeta">
     <h2><span class="icono">🗺️</span> Las islas y sus plantas — ¿cuál tiene más?</h2>
@@ -696,22 +696,22 @@
       💡 <b>Clave para recordar:</b> a mayor altitud → más pisos de vegetación → más ambientes distintos → más especies. Por eso Tenerife (3.718 m) supera a Fuerteventura (807 m) con más del doble de plantas.
     </div>
   </div>
-
+ 
   <!-- ACTIVIDAD 3: COMPARATIVA CANARIAS VS EUROPA -->
   <div class="tarjeta">
     <h2><span class="icono">🌍</span> ¿Por qué Canarias es tan especial?</h2>
     <p style="font-size:13px;color:#888780;margin-bottom:14px;">Compara Canarias con otras zonas. Haz clic en cada fila para entender la diferencia.</p>
     <div id="comparativa-zonas"></div>
   </div>
-
+ 
   <!-- ACTIVIDAD 4: QUIZ -->
   <div class="tarjeta">
     <h2><span class="icono">🎯</span> Quiz — Biodiversidad canaria</h2>
-    <div class="marcador">⭐ Puntuación: <span id="pts-c1">0</span> / 6</div>
+    <div class="marcador">⭐ Puntuación: <span id="pts-c1">0</span> / 15</div>
     <div id="quizC1"></div>
   </div>
 </div>
-
+ 
 <!-- ========== CLASE 2 ========== -->
 <div class="clase" id="clase-1">
   <div class="clase-header">
@@ -719,7 +719,7 @@
     <h1>¿De dónde vienen los seres vivos de Canarias?</h1>
     <p>Las islas surgieron del océano completamente vacías. ¿Cómo llegaron todos estos animales y plantas?</p>
   </div>
-
+ 
   <!-- INTRO ORIGEN -->
   <div class="tarjeta">
     <h2><span class="icono">🌋</span> El origen volcánico lo explica todo</h2>
@@ -737,7 +737,7 @@
       📌 Las especies canarias se clasifican en <b>autóctonas</b> (llegaron de forma natural) e <b>introducidas</b> (llegaron por la acción humana). Dentro de las autóctonas, las que han evolucionado aquí hasta ser exclusivas se llaman <b>endémicas</b>.
     </div>
   </div>
-
+ 
   <!-- AUTÓCTONO vs INTRODUCIDO DRAG -->
   <div class="tarjeta">
     <h2><span class="icono">🎲</span> Clasifica las especies — arrastra al grupo correcto</h2>
@@ -757,7 +757,7 @@
     <button class="btn-reiniciar" onclick="reiniciarDrag()">Reiniciar</button>
     <div class="resultado-drag" id="resultado-drag"></div>
   </div>
-
+ 
   <!-- CÓMO LLEGARON -->
   <div class="tarjeta">
     <h2><span class="icono">💨</span> ¿Cómo viajaron hasta aquí?</h2>
@@ -777,22 +777,22 @@
       🔄 <b>¡Sigue pasando hoy!</b> Cada año llegan a Canarias libélulas, langostas y mariposas desde África transportadas por el viento del sur (el "tiempo sur"). Los científicos lo monitorizan para estudiar la colonización natural.
     </div>
   </div>
-
+ 
   <!-- ESPECIES INTRODUCIDAS Y SUS DAÑOS -->
   <div class="tarjeta">
     <h2><span class="icono">⚠️</span> El problema de las especies introducidas</h2>
     <p style="font-size:13px;color:#888780;margin-bottom:14px;">Cuando el ser humano introduce una especie en un lugar donde no vivía, puede causar graves daños. Haz clic en cada caso para conocerlo.</p>
     <div id="intro-danios"></div>
   </div>
-
+ 
   <!-- QUIZ C2 -->
   <div class="tarjeta">
     <h2><span class="icono">🎯</span> Quiz — Origen y procedencia</h2>
-    <div class="marcador">⭐ Puntuación: <span id="pts-c2">0</span> / 5</div>
+    <div class="marcador">⭐ Puntuación: <span id="pts-c2">0</span> / 11</div>
     <div id="quizC2"></div>
   </div>
 </div>
-
+ 
 <!-- ========== CLASE 3 ========== -->
 <div class="clase" id="clase-2">
   <div class="clase-header">
@@ -800,7 +800,7 @@
     <h1>Especies únicas de Canarias</h1>
     <p>Un endemismo es una especie que vive <b>solo aquí</b> en todo el planeta. ¡Somos muy especiales!</p>
   </div>
-
+ 
   <!-- QUÉ ES UN ENDEMISMO -->
   <div class="tarjeta">
     <h2><span class="icono">🌍</span> ¿Qué es un endemismo?</h2>
@@ -826,36 +826,36 @@
       </div>
     </div>
   </div>
-
+ 
   <!-- TABLA ENDEMISMOS -->
   <div class="tarjeta">
     <h2><span class="icono">📊</span> ¿Cuántos endemismos hay? — haz clic para saber más</h2>
     <div class="datos-grid" id="datos-endemismos"></div>
     <div id="info-endemismos" style="margin-top:14px;padding:12px 16px;border-radius:10px;background:var(--morado-claro);color:#3C3489;font-size:14px;font-weight:600;display:none;"></div>
   </div>
-
+ 
   <!-- EJEMPLOS ENDEMISMOS -->
   <div class="tarjeta">
     <h2><span class="icono">🔬</span> Endemismos famosos de Canarias</h2>
     <p style="font-size:13px;color:#888780;margin-bottom:14px;">Haz clic en cada especie para ver su descripción, dónde vive, qué come y si está amenazada.</p>
     <div id="endemismos-lista"></div>
   </div>
-
+ 
   <!-- COMPARATIVA ENDEMISMOS MUNDIAL -->
   <div class="tarjeta">
     <h2><span class="icono">🏆</span> Canarias en el mundo — plantas endémicas por superficie</h2>
     <p style="font-size:13px;color:#888780;margin-bottom:14px;">Observa cuántas plantas endémicas tiene cada zona en relación a su tamaño. Los datos son sorprendentes.</p>
     <div id="comparativa-endemismos"></div>
   </div>
-
+ 
   <!-- QUIZ C3 -->
   <div class="tarjeta">
     <h2><span class="icono">🎯</span> Quiz — Endemismos</h2>
-    <div class="marcador">⭐ Puntuación: <span id="pts-c3">0</span> / 6</div>
+    <div class="marcador">⭐ Puntuación: <span id="pts-c3">0</span> / 8</div>
     <div id="quizC3"></div>
   </div>
 </div>
-
+ 
 <!-- ========== CLASE 4 ========== -->
 <div class="clase" id="clase-3">
   <div class="clase-header">
@@ -863,7 +863,7 @@
     <h1>Desde la cumbre hasta el fondo del mar</h1>
     <p>Canarias tiene paisajes muy distintos en muy poco espacio. ¡Explóralos todos!</p>
   </div>
-
+ 
   <!-- INTRO CONTINENTES MINIATURA -->
   <div class="tarjeta">
     <h2><span class="icono">🌐</span> Canarias: "continentes en miniatura"</h2>
@@ -887,7 +887,7 @@
       </div>
     </div>
   </div>
-
+ 
   <!-- PISOS VEGETACIÓN -->
   <div class="tarjeta">
     <h2><span class="icono">🏔️</span> Los pisos de vegetación — haz clic en cada uno</h2>
@@ -897,7 +897,7 @@
       ⚠️ <b>¡Importante!</b> Los pisos de vegetación existen en las laderas del <b>norte</b> (barlovento). En la ladera <b>sur</b> (sotavento) el monteverde desaparece porque no llega el mar de nubes.
     </div>
   </div>
-
+ 
   <!-- MEDIO MARINO -->
   <div class="tarjeta">
     <h2><span class="icono">🌊</span> Las zonas del mar — haz clic en cada una</h2>
@@ -907,14 +907,14 @@
       🐠 <b>Dato curioso:</b> Los fondos marinos de Canarias son tan ricos en biodiversidad que muchos científicos los consideran uno de los mejores lugares de Europa para el buceo científico. La corriente de Canarias trae aguas frías del norte que mezcla con las cálidas del sur, creando condiciones excepcionales.
     </div>
   </div>
-
+ 
   <!-- QUIZ C4 -->
   <div class="tarjeta">
     <h2><span class="icono">🎯</span> Quiz final — Los medios de Canarias</h2>
-    <div class="marcador">⭐ Puntuación: <span id="pts-c4">0</span> / 6</div>
+    <div class="marcador">⭐ Puntuación: <span id="pts-c4">0</span> / 4</div>
     <div id="quizC4"></div>
   </div>
-
+ 
   <!-- RETO FINAL -->
   <div class="tarjeta" style="background:var(--verde-oscuro);color:#fff;">
     <h2 style="color:#9FE1CB;"><span class="icono">🏆</span> ¡Reto creativo final!</h2>
@@ -929,10 +929,10 @@
     </div>
   </div>
 </div>
-
+ 
 <script>
 // ===================== DATOS =====================
-
+ 
 const datosEspecies = [
   { label:'Invertebrados', num:'8.500', clase:'verde', info:'¡Son los reyes de Canarias! Insectos, arañas, caracoles... Los encuentras en el suelo, en las flores, en los troncos, ¡en todas partes!' },
   { label:'Plantas', num:'3.000', clase:'azul', info:'Desde cactus en la costa hasta pinos en la cumbre. Las angiospermas (plantas con flores) son las más abundantes.' },
@@ -945,7 +945,7 @@ const datosEspecies = [
   { label:'Reptiles', num:'17', clase:'coral', info:'Lagartos y perenquenes (salamanquesas) son los más comunes. El lagarto gigante de El Hierro es una de las especies más espectaculares.' },
   { label:'Anfibios', num:'2', clase:'morado', info:'Solo 2 especies. Los anfibios necesitan agua y Canarias es muy seca, por lo que apenas pueden sobrevivir aquí.' }
 ];
-
+ 
 const islasData = [
   { nombre:'Tenerife', num:1190, info:'Es la isla con más especies de plantas porque es la más alta (3.718 m). La altitud crea muchos ambientes distintos: desde costa seca hasta alta montaña fría.' },
   { nombre:'Gran Canaria', num:1165, info:'La segunda isla en diversidad. También tiene gran altitud y variedad de paisajes. Tiene especies endémicas exclusivas de esta isla.' },
@@ -955,14 +955,14 @@ const islasData = [
   { nombre:'Lanzarote', num:493, info:'Muy árida y casi sin relieve. Sus paisajes volcánicos del Parque Nacional de Timanfaya son únicos, pero la biodiversidad vegetal es menor.' },
   { nombre:'El Hierro', num:543, info:'La isla más pequeña y más occidental. Tiene un gran valor natural y es la primera isla del mundo 100% sostenible con energías renovables.' }
 ];
-
+ 
 const quizC1 = [
   { p:'¿Cuántas especies distintas se han contabilizado en Canarias?', ops:['Unas 1.000','Cerca de 15.000','Más de 50.000','Unas 5.000'], ok:1, exp:'¡Casi 15.000 especies en un archipiélago tan pequeño! Eso es una biodiversidad extraordinaria.' },
   { p:'¿Qué grupo de seres vivos es el más diversificado en las islas Canarias?', ops:['Los peces','Los reptiles','Los invertebrados','Las aves'], ok:2, exp:'Los invertebrados, especialmente los insectos, son el grupo más numeroso y diverso de Canarias.' },
   { p:'¿Qué tipo de plantas son las más abundantes de Canarias?', ops:['Los musgos','Los helechos','Las gimnospermas','Las angiospermas'], ok:3, exp:'Las angiospermas (plantas con flores) son las más abundantes en las islas.' },
   { p:'¿Qué isla tiene mayor número de especies de plantas?', ops:['Gran Canaria','Lanzarote','Tenerife','Fuerteventura'], ok:2, exp:'Tenerife, con 1.190 especies de plantas, es la isla más diversa porque es la más alta y tiene más variedad de ambientes.' }
 ];
-
+ 
 // CLASE 2
 const speciesChips = [
   { nombre:'Drago', tipo:'autoctona' },
@@ -974,7 +974,7 @@ const speciesChips = [
   { nombre:'Ardilla moruna', tipo:'introducida' },
   { nombre:'Conejo', tipo:'introducida' }
 ];
-
+ 
 const timelineItems = [
   { tipo:'activa', icono:'🦇', titulo:'Murciélagos y aves (vuelo)', desc:'Llegaron volando desde el norte de África o el sur de Europa. Las aves además transportan semillas en sus plumas, patas y aparato digestivo.' },
   { tipo:'activa', icono:'🐟', titulo:'Peces y mamíferos acuáticos (nadando)', desc:'Cruzaron el océano nadando. Los delfines y tortugas marinas son ejemplos de animales que llegaron por sus propios medios.' },
@@ -982,13 +982,13 @@ const timelineItems = [
   { tipo:'pasiva', icono:'🪵', titulo:'Troncos flotantes (corrientes marinas)', desc:'Los troncos de madera a la deriva pueden transportar reptiles, pequeños invertebrados y semillas entre continentes.' },
   { tipo:'pasiva', icono:'🦗', titulo:'Insectos mayores (viento + vuelo)', desc:'Libélulas, langostas y mariposas pueden recorrer cientos de kilómetros ayudadas por el viento. Aún siguen llegando a las islas.' }
 ];
-
+ 
 const quizC2 = [
   { p:'¿Qué significa que una especie es "autóctona"?', ops:['Que fue traída por humanos','Que llegó de forma natural y se desarrolló aquí','Que viene de otro país','Que solo vive en las ciudades'], ok:1, exp:'Autóctona significa que llegó de forma natural, sin intervención humana, y se adaptó a vivir en las islas.' },
   { p:'¿Cómo llegaron las semillas del "verode" a las islas?', ops:['Las trajeron los conquistadores','Nadando en el mar','Con estructuras plumosas que vuelan con el viento','En los barcos de los pescadores'], ok:2, exp:'El verode tiene vilanos (estructuras plumosas) que permiten que sus semillas sean transportadas por el viento.' },
   { p:'Salvo murciélagos y musarañas, ¿cómo llegaron el resto de mamíferos a Canarias?', ops:['Volando','Nadando','Introducidos por el ser humano','Por corrientes marinas'], ok:2, exp:'Casi todos los mamíferos terrestres de Canarias (cabras, conejos, ratas, etc.) fueron introducidos por el ser humano.' }
 ];
-
+ 
 // CLASE 3
 const datosEndemismos = [
   { label:'Plantas endémicas', num:'522', clase:'verde', info:'De las 1.932 plantas autóctonas, 522 son exclusivas de Canarias. ¡No existen en ningún otro lugar del planeta!' },
@@ -996,7 +996,7 @@ const datosEndemismos = [
   { label:'Vertebrados endémicos', num:'21', clase:'naranja', info:'Lagarto gigante, pinzón azul, lisa de Gran Canaria... Especies únicas que no verás en ningún zoo del mundo (o casi).' },
   { label:'Plantas endémicas vs. Sáhara', num:'528 vs 189', clase:'morado', info:'Canarias (7.500 km²) tiene 528 plantas endémicas. El Sáhara (7.000.000 km²) solo tiene 189. ¡Las islas crean muchas más especies!' }
 ];
-
+ 
 const endemismosList = [
   { nombre:'Palmera canaria', cientifico:'Phoenix canariensis', icono:'🌴', desc:'Símbolo de Canarias. Vive en barrancos y laderas de todas las islas. Sus dátiles son comidos por muchas aves que dispersan sus semillas.', tipo:'Planta', zona:'Zona baja y termófila' },
   { nombre:'Pino canario', cientifico:'Pinus canariensis', icono:'🌲', desc:'El único pino del mundo que rebrota después de un incendio. Sus largas acículas "peinan" la niebla y producen agua que cae al suelo.', tipo:'Planta', zona:'Pinar (1.200 – 2.000 m)' },
@@ -1005,14 +1005,14 @@ const endemismosList = [
   { nombre:'Pinzón azul', cientifico:'Fringilla teydea', icono:'🐦', desc:'Solo vive en los pinares de Tenerife y Gran Canaria. El macho tiene un plumaje azul intenso. Está en peligro de extinción.', tipo:'Ave', zona:'Pinar' },
   { nombre:'Lagarto gigante de El Hierro', cientifico:'Gallotia simonyi', icono:'🦎', desc:'Puede medir más de 60 cm. Estuvo al borde de la extinción por culpa de los gatos y perros introducidos. Se recupera en cautividad.', tipo:'Reptil', zona:'Zona baja de El Hierro' }
 ];
-
+ 
 const quizC3 = [
   { p:'¿Qué es un endemismo?', ops:['Una especie muy antigua','Una especie que solo vive en una zona concreta del planeta','Una especie peligrosa','Una especie introducida por humanos'], ok:1, exp:'Un endemismo es una especie que solo existe en un área geográfica limitada y no se encuentra en ningún otro lugar del mundo.' },
   { p:'¿Por qué aparecen tantos endemismos en las islas?', ops:['Porque hay mucho calor','Porque las islas están cerca del mar','Por el aislamiento que impide la mezcla con poblaciones continentales','Porque los humanos las cuidan'], ok:2, exp:'El aislamiento hace que las poblaciones insulares evolucionen de forma independiente hasta convertirse en nuevas especies.' },
   { p:'¿Qué región de España tiene más endemismos?', ops:['Cataluña','Andalucía','Canarias','Galicia'], ok:2, exp:'¡Canarias es la región de España con mayor número de endemismos, a pesar de su pequeño tamaño!' },
   { p:'¿Qué árbol canario rebrota después de un incendio?', ops:['El drago','La palmera canaria','El pino canario','El acebuche'], ok:2, exp:'El pino canario es el único pino del mundo capaz de rebrotar tras un incendio, gracias a su adaptación al vulcanismo insular.' }
 ];
-
+ 
 // CLASE 4
 const pisosVeg = [
   { nombre:'Cardonal-tabaibal', alt:'0 – 200 m (hasta 700 m en sotavento)', color:'#FAEEDA', borde:'#EF9F27', icono:'🌵', texto:'La zona más seca y caliente. Cardones (cactus canarios) y tabaibas dominan el paisaje. Los reptiles, insectos y la musaraña son los animales más típicos. Las plantas guardan agua en sus tallos gruesos.' },
@@ -1021,25 +1021,25 @@ const pisosVeg = [
   { nombre:'Pinar canario', alt:'1.000 – 2.000 m', color:'#E6F1FB', borde:'#378ADD', icono:'🌲', texto:'Bosques de pino canario en casi todas las islas altas. El pino resiste el frío, la sequía y hasta los incendios. Aquí viven el pinzón azul y el pájaro picapinos.' },
   { nombre:'Matorral de alta montaña', alt:'+ 2.000 m', color:'var(--morado-claro)', borde:'var(--morado)', icono:'🏔️', texto:'Plantas bajas y robustas como las retamas del Teide. El tajinaste rojo es el símbolo de este piso. La violeta del Teide solo emerge unas semanas al año para florecer.' }
 ];
-
+ 
 const zonasMar = [
   { zona:'supralitoral', nombre:'Zona supralitoral', icono:'☀️', desc:'La zona entre el mar y la tierra. Solo la mojan las olas de temporal. Tiene poca vida: líquenes, algas verdeazuladas y el bígaro (caracol de roca).', seres:['Líquenes','Algas verdeazuladas','Bígaro'] },
   { zona:'intermareal', nombre:'Zona intermareal (mesolitoral)', icono:'🌊', desc:'Se inunda con la marea alta y queda al descubierto con la marea baja. Viven seres resistentes a secarse: lapas, balanos, mejillones, cangrejos verdes y peces como el caboso.', seres:['Lapas','Balanos','Mejillones','Cangrejo verde','Caboso'] },
   { zona:'infralitoral', nombre:'Zona infralitoral', icono:'🐠', desc:'Siempre bajo el agua. En fondos rocosos hay gran diversidad: algas, erizos, pulpos, estrellas de mar, morenas, viejas, sargos. En fondos arenosos: sebadales con muchos peces pequeños.', seres:['Erizos','Pulpo','Morena','Vieja','Sargo','Sebadal'] },
   { zona:'pelagica', nombre:'Alta mar (pelágica)', icono:'🦈', desc:'Aguas abiertas lejos de la costa. En la superficie: medusas, plancton. En profundidad: tiburones, pez espada, atunes, delfines y calderones.', seres:['Plancton','Medusa','Atún','Tiburón','Delfín','Calderón'] }
 ];
-
+ 
 const quizC4 = [
   { p:'¿Qué tipo de vegetación es típica de la zona baja de Canarias?', ops:['Pinos y helechos','Cardonal-tabaibal','Laurisilva húmeda','Retamas de montaña'], ok:1, exp:'El cardonal-tabaibal (cardones y tabaibas) es la vegetación de la zona más baja y seca de las islas.' },
   { p:'¿En qué orientación de las islas crece el monteverde?', ops:['Al sur (sotavento)','En las cumbres','Al norte (barlovento)','En la costa'], ok:2, exp:'El monteverde solo crece en la cara norte (barlovento) de las islas altas, donde los vientos alisios aportan humedad y forman el mar de nubes.' },
   { p:'¿Cómo se llama la zona marina siempre cubierta por el agua?', ops:['Supralitoral','Intermareal','Infralitoral','Pelágica'], ok:2, exp:'La zona infralitoral comienza en el límite inferior de las grandes mareas y está siempre cubierta por el mar.' },
   { p:'¿Qué planta endémica solo aparece unas semanas al año en la alta montaña del Teide?', ops:['La retama del Teide','El tajinaste rojo','La violeta del Teide','El pino canario'], ok:2, exp:'La violeta del Teide permanece enterrada casi todo el año y solo emerge en las épocas favorables para florecer.' }
 ];
-
+ 
 // ===================== RENDER =====================
-
+ 
 const datosGridCache = {};
-
+ 
 function renderDatosGrid(datos, contenedorId, infoId) {
   const cont = document.getElementById(contenedorId);
   datosGridCache[contenedorId] = { datos, infoId };
@@ -1049,14 +1049,14 @@ function renderDatosGrid(datos, contenedorId, infoId) {
       <div class="etiqueta">${d.label}</div>
     </div>`).join('');
 }
-
+ 
 function mostrarInfo(contenedorId, i) {
   const cache = datosGridCache[contenedorId];
   if (!cache || !cache.infoId) return;
   const el = document.getElementById(cache.infoId);
   if (el) { el.style.display='block'; el.innerHTML = '💡 ' + cache.datos[i].info; }
 }
-
+ 
 function renderIslas() {
   const cont = document.getElementById('islas-grid');
   cont.innerHTML = islasData.map((isla,i) => `
@@ -1066,13 +1066,13 @@ function renderIslas() {
       <div class="label-pequeño">especies de plantas</div>
     </div>`).join('');
 }
-
+ 
 function mostrarIsla(i) {
   const det = document.getElementById('isla-detalle');
   det.innerHTML = `<b>🌿 ${islasData[i].nombre}</b><br>${islasData[i].info}`;
   det.classList.add('visible');
 }
-
+ 
 function renderQuiz(datos, contenedorId, ptsId) {
   const cont = document.getElementById(contenedorId);
   cont.innerHTML = datos.map((q,qi) => `
@@ -1086,27 +1086,27 @@ function renderQuiz(datos, contenedorId, ptsId) {
       <div class="feedback" id="fb-${contenedorId}-${qi}"></div>
     </div>`).join('');
 }
-
+ 
 const puntajes = { quizC1:0, quizC2:0, quizC3:0, quizC4:0 };
 const respondidas = {};
-
+ 
 function responder(cid, qi, oi, ptsId) {
   const key = cid + '-' + qi;
   if (respondidas[key]) return;
   respondidas[key] = true;
-
+ 
   const quizMap = { quizC1, quizC2, quizC3, quizC4 };
   const datos = quizMap[cid];
   const q = datos[qi];
   const numOps = q.ops.length;
-
+ 
   for (let i = 0; i < numOps; i++) {
     const btn = document.getElementById(`op-${cid}-${qi}-${i}`);
     if (btn) btn.disabled = true;
     if (i === q.ok && btn) btn.classList.add('correcta');
     if (i === oi && i !== q.ok && btn) btn.classList.add('incorrecta');
   }
-
+ 
   const fb = document.getElementById(`fb-${cid}-${qi}`);
   if (oi === q.ok) {
     puntajes[cid]++;
@@ -1119,10 +1119,10 @@ function responder(cid, qi, oi, ptsId) {
   fb.style.display = 'block';
   document.getElementById(ptsId).textContent = puntajes[cid];
 }
-
+ 
 // DRAG & DROP (ratón + táctil)
 let dragEl = null;
-
+ 
 function renderDrag() {
   const banco = document.getElementById('banco-chips');
   const zonaA = document.getElementById('zona-autoctona');
@@ -1131,7 +1131,7 @@ function renderDrag() {
   zonaA.innerHTML = '';
   zonaI.innerHTML = '';
   document.getElementById('resultado-drag').className = 'resultado-drag';
-
+ 
   speciesChips.forEach((c,i) => {
     const chip = document.createElement('div');
     chip.className = 'chip';
@@ -1139,7 +1139,7 @@ function renderDrag() {
     chip.draggable = true;
     chip.id = 'chip-' + i;
     chip.dataset.tipo = c.tipo;
-
+ 
     // Eventos ratón
     chip.addEventListener('dragstart', e => {
       dragEl = chip;
@@ -1149,12 +1149,12 @@ function renderDrag() {
       chip.style.opacity = '1';
       dragEl = null;
     });
-
+ 
     // Eventos táctiles (mejorado para tablet y Android)
     let touchClone = null;
     let touchOffX = 0, touchOffY = 0;
     let touchMoving = false;
-
+ 
     chip.addEventListener('touchstart', e => {
       const t = e.touches[0];
       const r = chip.getBoundingClientRect();
@@ -1162,7 +1162,7 @@ function renderDrag() {
       touchOffY = t.clientY - r.top;
       touchMoving = false;
       dragEl = chip;
-
+ 
       // Pequeño retardo para distinguir tap de drag
       setTimeout(() => {
         if (dragEl !== chip) return;
@@ -1183,7 +1183,7 @@ function renderDrag() {
         chip.style.opacity = '0.35';
       }, 80);
     }, { passive: true });
-
+ 
     chip.addEventListener('touchmove', e => {
       e.preventDefault(); // Evita scroll al arrastrar
       touchMoving = true;
@@ -1200,7 +1200,7 @@ function renderDrag() {
         z.classList.toggle('over', dentro);
       });
     }, { passive: false });
-
+ 
     chip.addEventListener('touchend', e => {
       if (touchClone) {
         document.body.removeChild(touchClone);
@@ -1225,7 +1225,7 @@ function renderDrag() {
       dragEl = null;
       touchMoving = false;
     });
-
+ 
     chip.addEventListener('touchcancel', () => {
       if (touchClone) { document.body.removeChild(touchClone); touchClone = null; }
       chip.style.opacity = '1';
@@ -1235,11 +1235,11 @@ function renderDrag() {
         document.getElementById(id).classList.remove('over');
       });
     });
-
+ 
     banco.appendChild(chip);
   });
 }
-
+ 
 function drop(event, zona) {
   event.preventDefault();
   const zonaEl = document.getElementById('zona-' + zona);
@@ -1249,7 +1249,7 @@ function drop(event, zona) {
   dragEl.className = 'chip ' + (zona === 'autoctona' ? 'verde-chip' : 'coral-chip');
   dragEl = null;
 }
-
+ 
 function comprobarDrag() {
   let correctas = 0;
   let sinClasificar = 0;
@@ -1283,11 +1283,11 @@ function comprobarDrag() {
     res.textContent = `❌ ${correctas} de ${speciesChips.length} correctas. Las marcadas en rojo están en la columna equivocada. ¡Inténtalo de nuevo!`;
   }
 }
-
+ 
 function reiniciarDrag() {
   renderDrag();
 }
-
+ 
 function renderTimeline() {
   const cont = document.getElementById('timeline-dispersion');
   cont.innerHTML = timelineItems.map(t => `
@@ -1296,7 +1296,7 @@ function renderTimeline() {
       <p>${t.desc}</p>
     </div>`).join('');
 }
-
+ 
 function renderComparativaZonas() {
   const zonas = [
     { nombre:'Canarias', sup:'7.500 km²', sp:'~15.000', color:'var(--verde-claro)', borde:'var(--verde)', texto:'var(--verde-oscuro)' },
@@ -1315,7 +1315,7 @@ function renderComparativaZonas() {
       </div>
     </div>`).join('');
 }
-
+ 
 function renderComparativaEndemismos() {
   const datos = [
     { nombre:'Canarias', sup:'7.500 km²', end:'528', ratio:'1 por cada 14 km²', color:'var(--verde-claro)', borde:'var(--verde)', texto:'var(--verde-oscuro)' },
@@ -1333,7 +1333,7 @@ function renderComparativaEndemismos() {
       <div style="font-weight:800;font-size:1.4rem;color:${d.texto};">${d.end}</div>
     </div>`).join('');
 }
-
+ 
 function renderIntroDanios() {
   const danios = [
     { icono:'🐀', nombre:'Rata negra', desc:'Devora huevos y pollos de aves que anidan en el suelo. Ha causado la extinción de varias especies de aves en islas de todo el mundo.' },
@@ -1354,14 +1354,14 @@ function renderIntroDanios() {
       </div>
     </div>`).join('');
 }
-
+ 
 function toggleDanio(i) {
   const cont = document.getElementById('danio-' + i);
   const btn = cont.previousElementSibling;
   cont.classList.toggle('visible');
   btn.classList.toggle('abierto');
 }
-
+ 
 function renderEndemismos() {
   const cont = document.getElementById('endemismos-lista');
   cont.innerHTML = endemismosList.map((e,i) => `
@@ -1379,14 +1379,14 @@ function renderEndemismos() {
       </div>
     </div>`).join('');
 }
-
+ 
 function toggleAcordeon(i) {
   const cont = document.getElementById('ac-' + i);
   const btn = cont.previousElementSibling;
   cont.classList.toggle('visible');
   btn.classList.toggle('abierto');
 }
-
+ 
 function renderPisos() {
   const cont = document.getElementById('pisos-veg');
   cont.innerHTML = pisosVeg.map((p,i) => `
@@ -1402,14 +1402,14 @@ function renderPisos() {
       <div class="piso-detalle" id="piso-${i}">${p.texto}</div>
     </div>`).join('');
 }
-
+ 
 function togglePiso(i) {
   const d = document.getElementById('piso-' + i);
   const arr = document.getElementById('arr-' + i);
   d.classList.toggle('visible');
   arr.style.transform = d.classList.contains('visible') ? 'rotate(180deg)' : '';
 }
-
+ 
 function renderZonasMar() {
   const cont = document.getElementById('zonas-mar');
   cont.innerHTML = zonasMar.map((z,i) => `
@@ -1422,12 +1422,12 @@ function renderZonasMar() {
       </div>
     </div>`).join('');
 }
-
+ 
 function toggleZona(i) {
   const det = document.getElementById('zm-' + i);
   det.style.display = det.style.display === 'none' ? 'block' : 'none';
 }
-
+ 
 function mostrarClase(n) {
   document.querySelectorAll('.clase').forEach(c => c.classList.remove('visible'));
   document.querySelectorAll('.topbar button').forEach(b => b.classList.remove('activa'));
@@ -1435,7 +1435,7 @@ function mostrarClase(n) {
   document.querySelectorAll('.topbar button')[n].classList.add('activa');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
-
+ 
 // ===================== INIT =====================
 function initApp() {
   renderDatosGrid(datosEspecies, 'datos-c1', 'info-dato');
@@ -1446,7 +1446,7 @@ function initApp() {
   renderTimeline();
   renderIntroDanios();
   renderQuiz(quizC2, 'quizC2', 'pts-c2');
-  renderDatosGrid(datosEndemismos, 'datos-endemismos', null);
+  renderDatosGrid(datosEndemismos, 'datos-endemismos', 'info-endemismos');
   renderEndemismos();
   renderComparativaEndemismos();
   renderQuiz(quizC3, 'quizC3', 'pts-c3');
@@ -1454,13 +1454,13 @@ function initApp() {
   renderZonasMar();
   renderQuiz(quizC4, 'quizC4', 'pts-c4');
 }
-
+ 
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initApp);
 } else {
   initApp();
 }
-
+ 
 // Event delegation segura (compatible con OneDrive/Safari)
 document.addEventListener('click', function(e) {
   // Navegación entre clases
