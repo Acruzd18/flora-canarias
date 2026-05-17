@@ -707,7 +707,7 @@
   <!-- ACTIVIDAD 4: QUIZ -->
   <div class="tarjeta">
     <h2><span class="icono">🎯</span> Quiz — Biodiversidad canaria</h2>
-    <div class="marcador">⭐ Puntuación: <span id="pts-c1">0</span> / 15</div>
+    <div class="marcador">⭐ Puntuación: <span id="pts-c1">0</span> / 4</div>
     <div id="quizC1"></div>
   </div>
 </div>
@@ -788,7 +788,7 @@
   <!-- QUIZ C2 -->
   <div class="tarjeta">
     <h2><span class="icono">🎯</span> Quiz — Origen y procedencia</h2>
-    <div class="marcador">⭐ Puntuación: <span id="pts-c2">0</span> / 11</div>
+    <div class="marcador">⭐ Puntuación: <span id="pts-c2">0</span> / 4</div>
     <div id="quizC2"></div>
   </div>
 </div>
@@ -851,7 +851,7 @@
   <!-- QUIZ C3 -->
   <div class="tarjeta">
     <h2><span class="icono">🎯</span> Quiz — Endemismos</h2>
-    <div class="marcador">⭐ Puntuación: <span id="pts-c3">0</span> / 8</div>
+    <div class="marcador">⭐ Puntuación: <span id="pts-c3">0</span> / 4</div>
     <div id="quizC3"></div>
   </div>
 </div>
@@ -986,7 +986,8 @@ const timelineItems = [
 const quizC2 = [
   { p:'¿Qué significa que una especie es "autóctona"?', ops:['Que fue traída por humanos','Que llegó de forma natural y se desarrolló aquí','Que viene de otro país','Que solo vive en las ciudades'], ok:1, exp:'Autóctona significa que llegó de forma natural, sin intervención humana, y se adaptó a vivir en las islas.' },
   { p:'¿Cómo llegaron las semillas del "verode" a las islas?', ops:['Las trajeron los conquistadores','Nadando en el mar','Con estructuras plumosas que vuelan con el viento','En los barcos de los pescadores'], ok:2, exp:'El verode tiene vilanos (estructuras plumosas) que permiten que sus semillas sean transportadas por el viento.' },
-  { p:'Salvo murciélagos y musarañas, ¿cómo llegaron el resto de mamíferos a Canarias?', ops:['Volando','Nadando','Introducidos por el ser humano','Por corrientes marinas'], ok:2, exp:'Casi todos los mamíferos terrestres de Canarias (cabras, conejos, ratas, etc.) fueron introducidos por el ser humano.' }
+  { p:'Salvo murciélagos y musarañas, ¿cómo llegaron el resto de mamíferos a Canarias?', ops:['Volando','Nadando','Introducidos por el ser humano','Por corrientes marinas'], ok:2, exp:'Casi todos los mamíferos terrestres de Canarias (cabras, conejos, ratas, etc.) fueron introducidos por el ser humano.' },
+  { p:'¿Qué animal llegó a Canarias transportado en troncos flotantes a la deriva?', ops:['Murciélagos','Aves marinas','Reptiles e invertebrados pequeños','Peces de agua dulce'], ok:2, exp:'Los troncos de madera que flotan en el mar pueden transportar reptiles y pequeños invertebrados entre continentes y llegar a las islas.' }
 ];
  
 // CLASE 3
@@ -1446,7 +1447,7 @@ function initApp() {
   renderTimeline();
   renderIntroDanios();
   renderQuiz(quizC2, 'quizC2', 'pts-c2');
-  renderDatosGrid(datosEndemismos, 'datos-endemismos', 'info-endemismos');
+  renderDatosGrid(datosEndemismos, 'datos-endemismos', null);
   renderEndemismos();
   renderComparativaEndemismos();
   renderQuiz(quizC3, 'quizC3', 'pts-c3');
@@ -1473,4 +1474,3 @@ document.addEventListener('click', function(e) {
 </script>
 </body>
 </html>
-
